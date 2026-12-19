@@ -267,3 +267,6 @@ footer .pub { margin-top: .75rem; color: var(--text-secondary); }
   .flow-split { flex-direction: column; align-items: center; }
   figure.diagram { padding: 1.25rem 1rem 1rem; }
 }
+
+/* Buttons inside .content: `.content a` out-ranks `.cta-primary`, which left blue text on a blue button. */
+.content a.cta-primary, .content a.cta-primary:hover { color: #fff; }
