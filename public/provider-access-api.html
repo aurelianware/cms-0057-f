@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Provider Access API (CMS-0057-F): FHIR Requirements &amp; 2027 Deadline</title>
-    <meta name="description" content="What the CMS Provider Access API must share (claims, USCDI and prior auth data), attribution and opt-out, FHIR Bulk Data and SMART auth, the January 1, 2027 deadline, and a payer checklist.">
+    <title>Provider Access API (CMS-0057-F): FHIR Requirements Now in Effect</title>
+    <meta name="description" content="What the CMS Provider Access API must share (claims, USCDI and prior auth data), attribution and opt-out, FHIR Bulk Data and SMART auth, who it has applied to since January 1, 2027, and a payer checklist.">
     <meta name="keywords" content="Provider Access API, CMS-0057-F, FHIR provider API, provider data access, payer provider interoperability, claims data provider, USCDI, care coordination API, value-based care, HL7 FHIR R4">
     <link rel="canonical" href="https://cms-0057-f.com/provider-access-api">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -16,11 +16,11 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://cms-0057-f.com/og.png">
-    <meta property="og:title" content="Provider Access API (CMS-0057-F): FHIR Requirements &amp; 2027 Deadline">
+    <meta property="og:title" content="Provider Access API (CMS-0057-F): FHIR Requirements Now in Effect">
     <meta property="og:description" content="What the CMS-0057-F Provider Access API is, who must implement it, what data it exposes, how FHIR and SMART Backend Services authorization work, plus a reference architecture and payer checklist.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://cms-0057-f.com/provider-access-api">
-    <meta name="twitter:title" content="Provider Access API (CMS-0057-F): FHIR Requirements &amp; 2027 Deadline">
+    <meta name="twitter:title" content="Provider Access API (CMS-0057-F): FHIR Requirements Now in Effect">
     <meta name="twitter:description" content="Requirements, FHIR, authorization, architecture, and a payer checklist for the CMS-0057-F Provider Access API.">
     <link rel="stylesheet" href="/css/nav-extra.css">
     <link rel="stylesheet" href="/css/guides.css">
@@ -35,7 +35,7 @@
         "description": "What the CMS-0057-F Provider Access API is, who must implement it, what data must be exposed, how FHIR and SMART Backend Services authorization work, a reference architecture, and a payer implementation checklist.",
         "url": "https://cms-0057-f.com/provider-access-api",
         "datePublished": "2026-09-03",
-        "dateModified": "2026-11-22",
+        "dateModified": "2027-01-01",
         "author": { "@type": "Organization", "name": "Aurelianware, Inc." },
         "publisher": { "@type": "Organization", "name": "Aurelianware, Inc.", "url": "https://cloudhealthoffice.com" },
         "about": { "@type": "Thing", "name": "CMS Provider Access API" },
@@ -143,7 +143,7 @@
         <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
         <ul class="nav-links" id="nav-links">
             <li><a href="/">Overview</a></li>
-            <li><a href="/in-effect-2026">2026 status</a></li>
+            <li><a href="/in-effect-2026">In effect now</a></li>
             <li><a href="/patient-access-api">Patient Access API</a></li>
             <li><a href="/provider-access-api" class="active">Provider Access API</a></li>
             <li><a href="/payer-to-payer-api">Payer-to-Payer API</a></li>
@@ -154,7 +154,7 @@
             <li><a href="/faq">FAQ</a></li>
         </ul>
     </div>
-<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated November 2026</span></div>
+<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated January 2027</span></div>
 </nav>
 
 <div class="page-header">
@@ -171,7 +171,7 @@
         <li><strong>What it is:</strong> a FHIR R4 API that lets in-network providers pull the data a payer holds about the patients attributed to them.</li>
         <li><strong>What it shares:</strong> claims and encounter data (without remittance or cost-sharing details), USCDI clinical data, and prior authorization information other than for drugs.</li>
         <li><strong>Who must build it:</strong> Medicare Advantage organizations, state Medicaid and CHIP fee-for-service programs, Medicaid and CHIP managed care plans, and QHP issuers on the Federally-facilitated Exchanges.</li>
-        <li><strong>Deadline:</strong> January 1, 2027 (for managed care plans and QHP issuers, the rating period or plan year beginning on or after that date).</li>
+        <li><strong>In effect:</strong> from January 1, 2027 (for managed care plans and QHP issuers, the rating period or plan year beginning on or after that date). <a href="/after-january-2027#find-your-date">Find your date</a>.</li>
         <li><strong>Key mechanics:</strong> a provider attribution process, patient opt-out, data back to January 1, 2016, and a response no later than one business day after the provider's request.</li>
     </ul>
 </div>
@@ -277,7 +277,7 @@
         <tr><td class="row-head">Patient control</td><td>Opt-out of provider sharing</td><td>Opt-in by authorizing an app</td></tr>
         <tr><td class="row-head">Cost-sharing / remittances</td><td>Excluded</td><td>Cost-sharing included</td></tr>
         <tr><td class="row-head">Scale pattern</td><td>Attributed populations (Bulk Data)</td><td>One patient at a time</td></tr>
-        <tr><td class="row-head">Compliance date</td><td>January 1, 2027</td><td>Existing API; PA data by Jan 1, 2027</td></tr>
+        <tr><td class="row-head">Compliance date</td><td>January 1, 2027</td><td>Existing API; PA data from Jan 1, 2027</td></tr>
     </tbody>
 </table>
 </div>
@@ -313,7 +313,7 @@
 
 <aside class="cho-cta" aria-label="Cloud Health Office">
     <p class="cho-cta-kicker">From the publisher of this guide</p>
-    <p class="cho-cta-title">Need a Provider Access API live by January 1, 2027?</p>
+    <p class="cho-cta-title">Provider Access API not live yet?</p>
     <p>Cloud Health Office, from Aurelianware, is a source-available, FHIR-native health plan administration platform. It serves the CMS-0057-F APIs beside QNXT, Facets or HealthEdge in a tenant your plan controls, then can take over one function at a time, on your schedule.</p>
     <div class="cho-cta-actions">
         <a class="cho-cta-primary" href="https://cloudhealthoffice.com/schedule-demo/?utm_source=cms-0057-f.com&amp;utm_medium=referral&amp;utm_campaign=seo-cta&amp;utm_content=provider-access-api">Schedule a demo</a>
@@ -347,7 +347,7 @@
       <a href="https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability">Federal Register (CMS-0057-F)</a>
     </p>
     <p class="pub">Content is based on the publicly available final rule (RIN 0938-AU87). Implementation of APIs is a product concern — see <a href="https://cloudhealthoffice.com/cms-0057f-compliance">Cloud Health Office</a>.<br>
-    &copy; 2024–2026 Aurelianware, Inc. All rights reserved.</p>
+    &copy; 2024–2027 Aurelianware, Inc. All rights reserved.</p>
 </footer>
     <script src="/js/site.js" defer></script>
 </body>

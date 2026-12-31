@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CMS-0057-F Fact Sheet (2026 &amp; 2027 Dates): Who Must Comply, the Rules, the Four APIs</title>
-    <meta name="description" content="CMS-0057-F on one page: who must comply, the 72-hour and 7-day prior authorization rules in effect since 2026, and the four FHIR APIs due January 1, 2027. Links to the official CMS fact sheet.">
+    <meta name="description" content="CMS-0057-F on one page: who must comply, the 72-hour and 7-day prior authorization rules in effect since 2026, and the four FHIR APIs in effect from January 1, 2027. Links to the official CMS fact sheet.">
     <meta name="keywords" content="CMS-0057-F fact sheet, CMS 0057 fact sheet, CMS 0057 F fact sheet, CMS interoperability fact sheet, CMS-0057-F requirements, CMS-0057-F APIs, CMS-0057-F deadlines, prior authorization rule summary, FHIR API mandate summary">
     <link rel="canonical" href="https://cms-0057-f.com/fact-sheet">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -35,7 +35,7 @@
         "description": "An independent CMS-0057-F fact sheet covering the four FHIR APIs, FHIR requirements, covered payer types, and compliance deadlines of the CMS Interoperability and Prior Authorization final rule.",
         "url": "https://cms-0057-f.com/fact-sheet",
         "datePublished": "2026-09-03",
-        "dateModified": "2026-11-22",
+        "dateModified": "2027-01-01",
         "author": { "@type": "Organization", "name": "Aurelianware, Inc." },
         "publisher": { "@type": "Organization", "name": "Aurelianware, Inc.", "url": "https://cloudhealthoffice.com" },
         "isBasedOn": "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f",
@@ -131,7 +131,7 @@
         <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
         <ul class="nav-links" id="nav-links">
             <li><a href="/">Overview</a></li>
-            <li><a href="/in-effect-2026">2026 status</a></li>
+            <li><a href="/in-effect-2026">In effect now</a></li>
             <li><a href="/patient-access-api">Patient Access API</a></li>
             <li><a href="/provider-access-api">Provider Access API</a></li>
             <li><a href="/payer-to-payer-api">Payer-to-Payer API</a></li>
@@ -142,7 +142,7 @@
             <li><a href="/faq">FAQ</a></li>
         </ul>
     </div>
-<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated November 2026</span></div>
+<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated January 2027</span></div>
 </nav>
 
 <div class="page-header">
@@ -162,7 +162,7 @@
     </div>
     <div class="hero-stat hs-amber">
         <div class="num num-amber num-date">Jan 1, 2027</div>
-        <div class="label">Four FHIR APIs live</div>
+        <div class="label">Four FHIR APIs in effect</div>
     </div>
     <div class="hero-stat hs-blue">
         <div class="num num-blue num-date">72h / 7d</div>
@@ -177,17 +177,17 @@
 </div>
 
 <h2>Executive Summary</h2>
-<p>CMS-0057-F, "Advancing Interoperability and Improving Prior Authorization Processes," requires impacted payers to implement four standards-based <strong>FHIR APIs</strong> and to streamline prior authorization. The four APIs — <a href="/patient-access-api">Patient Access</a>, <a href="/provider-access-api">Provider Access</a>, <a href="/payer-to-payer-api">Payer-to-Payer</a>, and <a href="/prior-authorization-api">Prior Authorization</a> — share a common HL7 FHIR R4 foundation but serve different audiences. Prior authorization <em>process</em> reforms (response timeframes, specific denial reasons, and public metrics) have applied since January 1, 2026; the four <em>API</em> requirements are due January 1, 2027. The rest of this page summarizes who is covered, the APIs, the standards, and the deadlines, and links onward to detailed guidance.</p>
+<p>CMS-0057-F, "Advancing Interoperability and Improving Prior Authorization Processes," requires impacted payers to implement four standards-based <strong>FHIR APIs</strong> and to streamline prior authorization. The four APIs — <a href="/patient-access-api">Patient Access</a>, <a href="/provider-access-api">Provider Access</a>, <a href="/payer-to-payer-api">Payer-to-Payer</a>, and <a href="/prior-authorization-api">Prior Authorization</a> — share a common HL7 FHIR R4 foundation but serve different audiences. Prior authorization <em>process</em> reforms (response timeframes, specific denial reasons, and public metrics) have applied since January 1, 2026; the four <em>API</em> requirements took effect January 1, 2027, with later dates for some managed care plans. The rest of this page summarizes who is covered, the APIs, the standards, and the dates, and links onward to detailed guidance.</p>
 
 <h2>Effective &amp; Compliance Dates</h2>
 <div class="fact-grid">
     <div class="fact-card">
-        <h3><span class="fact-icon fi-green">✓</span> In effect — Jan 1, 2026</h3>
-        <p>Prior authorization <strong>process</strong> requirements: 72-hour (urgent) / 7-day (standard) decision timeframes, specific denial reasons, and public PA metrics reporting (except QHP timeframe exemptions). See <a href="/in-effect-2026">what's in effect in 2026</a>.</p>
+        <h3><span class="fact-icon fi-green">✓</span> In effect: Jan 1, 2026</h3>
+        <p>Prior authorization <strong>process</strong> requirements: 72-hour (urgent) / 7-day (standard) decision timeframes, specific denial reasons, and public PA metrics reporting (except QHP timeframe exemptions). See <a href="/in-effect-2026">what is in effect now</a>.</p>
     </div>
     <div class="fact-card">
-        <h3><span class="fact-icon fi-amber">!</span> Due — Jan 1, 2027</h3>
-        <p>The four FHIR <strong>APIs</strong> must be live: Patient Access (with PA data), Provider Access, Payer-to-Payer, and Prior Authorization. Managed care and QHP issuers phase in by rating/plan year on or after this date. See the <a href="/compliance-timeline">compliance timeline</a>.</p>
+        <h3><span class="fact-icon fi-green">✓</span> In effect: Jan 1, 2027</h3>
+        <p>The four FHIR <strong>APIs</strong> are required: Patient Access (with PA data), Provider Access, Payer-to-Payer, and Prior Authorization. Managed care plans follow the rating period, and QHP issuers the plan year, beginning on or after this date. See <a href="/after-january-2027#find-your-date">how to find your plan's date</a>.</p>
     </div>
     <div class="fact-card">
         <h3><span class="fact-icon fi-blue">▸</span> CY 2027 performance period</h3>
@@ -231,35 +231,36 @@
 <div style="overflow-x:auto">
 <table class="compare-table">
     <thead>
-        <tr><th>API</th><th>Purpose</th><th>Key Data</th><th>Deadline</th></tr>
+        <tr><th>API</th><th>Purpose</th><th>Key Data</th><th>In effect from</th></tr>
     </thead>
     <tbody>
         <tr>
             <td class="api-name"><a href="/patient-access-api" style="color:var(--accent-cyan);text-decoration:none">Patient Access API</a></td>
             <td>Patient-facing data access via third-party apps</td>
             <td>Claims, USCDI clinical data, prior auth info, lab results, cost-sharing</td>
-            <td>Jan 2027 (PA data enhancement)</td>
+            <td>Jan 1, 2027 (PA data enhancement)*</td>
         </tr>
         <tr>
             <td class="api-name"><a href="/provider-access-api" style="color:var(--accent-green);text-decoration:none">Provider Access API</a></td>
             <td>Provider access to patient data held by payers</td>
             <td>Claims &amp; encounters (no remittances), USCDI, prior auth info</td>
-            <td>Jan 2027</td>
+            <td>Jan 1, 2027*</td>
         </tr>
         <tr>
             <td class="api-name"><a href="/payer-to-payer-api" style="color:var(--accent-purple);text-decoration:none">Payer-to-Payer API</a></td>
             <td>Automated data exchange when patients change plans</td>
             <td>5 years of claims, USCDI, prior auth info; quarterly concurrent exchange</td>
-            <td>Jan 2027</td>
+            <td>Jan 1, 2027*</td>
         </tr>
         <tr>
             <td class="api-name"><a href="/prior-authorization-api" style="color:var(--accent-amber);text-decoration:none">Prior Authorization API</a></td>
             <td>Electronic PA requirements discovery, docs, and submission</td>
             <td>PA requirement check, documentation rules, request submission &amp; decision</td>
-            <td>Jan 2027</td>
+            <td>Jan 1, 2027*</td>
         </tr>
     </tbody>
 </table>
+<p style="font-size:.82rem;margin-top:.75rem">* Medicaid and CHIP managed care plans: the rating period, and QHP issuers on the FFEs: the plan year, beginning on or after this date.</p>
 </div>
 
 <h2>Prior Authorization Process Reforms (2026)</h2>
@@ -365,7 +366,7 @@
 </ul>
 <p>For depth, start with <a href="/guides/fhir-for-cms-0057-f">FHIR for CMS-0057-F</a>, then <a href="/guides/crd-dtr-pas-cms-0057-f">CRD, DTR and PAS</a> and <a href="/guides/cms-0057-f-qnxt">CMS-0057-F with QNXT</a>.</p>
 
-<p><strong>After the deadline:</strong> <a href="/after-january-2027">who is due when, how it is enforced, and a checklist for testing your APIs</a>.</p>
+<p><strong>Now that the date has arrived:</strong> <a href="/after-january-2027">who starts when, how it is enforced, and a checklist for testing your APIs</a>.</p>
 
 <aside class="cho-cta" aria-label="Cloud Health Office">
     <p class="cho-cta-kicker">From the publisher of this guide</p>
@@ -406,7 +407,7 @@
       <a href="https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability">Federal Register (CMS-0057-F)</a>
     </p>
     <p class="pub">Content is based on the publicly available final rule (RIN 0938-AU87). Implementation of APIs is a product concern — see <a href="https://cloudhealthoffice.com/cms-0057f-compliance">Cloud Health Office</a>.<br>
-    &copy; 2024–2026 Aurelianware, Inc. All rights reserved.</p>
+    &copy; 2024–2027 Aurelianware, Inc. All rights reserved.</p>
 </footer>
 
     <script src="/js/site.js" defer></script>
