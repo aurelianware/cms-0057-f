@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CMS-0057-F After January 1, 2027: Who Is Due, Enforcement and an API Checklist</title>
-    <meta name="description" content="What changes on January 1, 2027 under CMS-0057-F: which payers are due on that date and which later, how the rule is enforced, and a checklist for testing the four FHIR APIs you stood up.">
+    <title>CMS-0057-F After January 1, 2027: Who Must Comply Now, Who Has Later Dates</title>
+    <meta name="description" content="The CMS-0057-F API requirements took effect January 1, 2027. Which payers start on that date and which later, how to find your plan's date, how it is enforced, and an API testing checklist.">
     <meta name="keywords" content="Patient Access API, CMS-0057-F, FHIR Patient Access, HL7 FHIR R4, USCDI, patient health data API, claims data API, prior authorization patient access, SMART App Launch, OAuth 2.0, healthcare interoperability">
     <link rel="canonical" href="https://cms-0057-f.com/after-january-2027">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -18,7 +18,7 @@
     <meta name="twitter:image" content="https://cms-0057-f.com/og.png">
     <link rel="stylesheet" href="/css/nav-extra.css">
     <meta property="og:title" content="CMS-0057-F after January 1, 2027">
-    <meta property="og:description" content="What changes on January 1, 2027 under CMS-0057-F: which payers are due on that date and which later, how the rule is enforced, and a checklist for testing the four FHIR APIs you stood up.">
+    <meta property="og:description" content="The CMS-0057-F API requirements took effect January 1, 2027. Which payers start on that date and which later, how to find your plan's date, how it is enforced, and an API testing checklist.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -26,11 +26,11 @@
 {
     "@context": "https://schema.org",
     "@type": "TechArticle",
-    "headline": "CMS-0057-F after January 1, 2027: who is due, enforcement and an API checklist",
-    "description": "What changes on January 1, 2027 under CMS-0057-F: which payers are due on that date and which later, how the rule is enforced, and a checklist for testing the four FHIR APIs you stood up.",
+    "headline": "CMS-0057-F after January 1, 2027: who must comply now, who has later dates, and an API checklist",
+    "description": "The CMS-0057-F API requirements took effect January 1, 2027. Which payers start on that date and which later, how to find your plan's date, how it is enforced, and an API testing checklist.",
     "url": "https://cms-0057-f.com/after-january-2027",
     "datePublished": "2026-12-19",
-    "dateModified": "2026-12-19",
+    "dateModified": "2027-01-01",
     "author": {
         "@type": "Organization",
         "name": "Aurelianware, Inc.",
@@ -123,7 +123,7 @@
         <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
         <ul class="nav-links" id="nav-links">
             <li><a href="/">Overview</a></li>
-            <li><a href="/in-effect-2026">2026 status</a></li>
+            <li><a href="/in-effect-2026">In effect now</a></li>
             <li><a href="/patient-access-api">Patient Access API</a></li>
             <li><a href="/provider-access-api">Provider Access API</a></li>
             <li><a href="/payer-to-payer-api">Payer-to-Payer API</a></li>
@@ -134,24 +134,37 @@
             <li><a href="/faq">FAQ</a></li>
         </ul>
     </div>
-<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated December 2026</span></div>
+<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated January 2027</span></div>
 </nav>
 
 <div class="page-header">
     <div class="breadcrumb"><a href="/">Home</a> / After January 1, 2027</div>
     <h1>CMS-0057-F <em>after January 1, 2027</em></h1>
-    <p class="lead">On January 1, 2027 the four FHIR API requirements come due. The date is not the same for every payer, and having an API switched on is not the same as having one that works. This page covers who is due when, how the rule is enforced, and a checklist for testing what you stood up. Written December 2026.</p>
+    <p class="lead">The four FHIR API requirements took effect on January 1, 2027. The date is not the same for every payer, and having an API switched on is not the same as having one that works. This page covers who starts when, how to find your own date, how the rule is enforced, and a checklist for testing your APIs.</p>
 </div>
 <div class="content">
-<h2>Who is due on January 1, and who is due later</h2>
+<h2>Who starts on January 1, 2027, and who starts later</h2>
 <p>CMS uses “January 1, 2027” as shorthand. The actual trigger depends on the kind of payer:</p>
 <div class="data-grid">
   <div class="data-item"><h4>Medicare Advantage organizations</h4><p>January 1, 2027. A hard date.</p></div>
-  <div class="data-item"><h4>State Medicaid and CHIP fee-for-service programs</h4><p>January 1, 2027. A hard date, with an extension or exemption possible on request.</p></div>
-  <div class="data-item"><h4>Medicaid managed care plans and CHIP managed care entities</h4><p>The rating period that begins on or after January 1, 2027. For a plan on a July rating period, that is later in the year.</p></div>
-  <div class="data-item"><h4>QHP issuers on the Federally-facilitated Exchanges</h4><p>Plan years beginning on or after January 1, 2027, with an exception possible on annual approval.</p></div>
+  <div class="data-item"><h4>State Medicaid and CHIP fee-for-service programs</h4><p>January 1, 2027. A hard date, unless CMS granted the State an extension or exemption.</p></div>
+  <div class="data-item"><h4>Medicaid managed care plans and CHIP managed care entities</h4><p>The rating period that begins on or after January 1, 2027. For a plan on a July rating period, that is July 1, 2027.</p></div>
+  <div class="data-item"><h4>QHP issuers on the Federally-facilitated Exchanges</h4><p>Plan years beginning on or after January 1, 2027, unless the Exchange granted an exception. Individual market plan years start January 1.</p></div>
 </div>
-<p>Source: the <a href="https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f">CMS fact sheet</a> and the <a href="https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability">Federal Register text of CMS-0057-F</a>. The dates are laid out in full on the <a href="/compliance-timeline">compliance timeline</a>.</p>
+<p>Source: the <a href="https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f">CMS fact sheet</a> and the <a href="https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability">Federal Register text of CMS-0057-F</a>. The dates are laid out in full on the <a href="/compliance-timeline">compliance timeline</a>. As of December 31, 2026, the CMS pages for this rule still gave January 1, 2027 as the general date, and we found no CMS or Federal Register notice delaying it.</p>
+
+<h2 id="find-your-date">How to find your plan's date</h2>
+<p>Work through this by line of business. One organization can have several dates, for example January 1 for Medicare Advantage and a later one for a Medicaid contract.</p>
+<ul>
+  <li><strong>Medicare Advantage:</strong> January 1, 2027. There is nothing to look up.</li>
+  <li><strong>Medicaid managed care (MCOs, PIHPs and PAHPs):</strong> find the rating period for your State contract. It is the 12-month period the State selects for its capitation rates, and it is written in the rate certification the State submits to CMS (<a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-A">42 CFR 438.2</a>). Your date is the first day of the first rating period that begins on or after January 1, 2027. If your current rating period runs July 1, 2026 to June 30, 2027, that is July 1, 2027. If it runs with the calendar year, it is January 1, 2027.</li>
+  <li><strong>CHIP managed care entities:</strong> the same rating period test applies, using your CHIP contract. It may not match your Medicaid contract.</li>
+  <li><strong>QHP issuers on the FFEs:</strong> the date follows the plan year, but individual market coverage runs on the calendar year (<a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-147/section-147.104">45 CFR 147.104(f)</a>), so in practice it is January 1, 2027. Issuers that offer only stand-alone dental plans, or only FF-SHOP plans, are outside the rule.</li>
+  <li><strong>State Medicaid and CHIP fee-for-service programs:</strong> January 1, 2027, unless CMS approved an extension or exemption for your program.</li>
+</ul>
+<div class="info-box">
+  <strong>Managed care plans: check the Patient Access API separately.</strong> The preamble to the final rule applies the rating period date to all of the API policies. The codified text is less tidy for one of them. For prior authorization data in the Patient Access API, <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-D/section-438.242">42 CFR 438.242(b)(9)(ii)</a> refers to the rating period beginning on or after January 1, <em>2026</em>, while the section it points to, <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-431/subpart-B/section-431.60">42 CFR 431.60(b)(5)</a>, begins January 1, 2027. If you are relying on a later 2027 date for that API, confirm it with your State first.
+</div>
 
 <h2>What has to be working</h2>
 <div class="data-grid">
@@ -163,7 +176,7 @@
 <p>The API is only part of each requirement. The opt-out and opt-in processes and the member and provider materials are in the rule too, and they are the pieces most often left for last.</p>
 
 <h2>What carries over from 2026</h2>
-<p>Nothing that took effect on January 1, 2026 goes away. Impacted payers (except QHP issuers on the FFEs) still have to decide urgent requests within <strong>72 hours</strong> and standard requests within <strong>7 calendar days</strong>, give a <strong>specific reason</strong> for a denial, <strong>publicly report</strong> prior authorization metrics, and report <strong>Patient Access API utilization</strong> to CMS each year. See <a href="/in-effect-2026">what took effect in 2026</a>.</p>
+<p>Nothing that took effect on January 1, 2026 goes away. Impacted payers still have to decide urgent requests within <strong>72 hours</strong> and standard requests within <strong>7 calendar days</strong> (except QHP issuers on the FFEs), give a <strong>specific reason</strong> for a denial, <strong>publicly report</strong> prior authorization metrics, and report <strong>Patient Access API utilization</strong> to CMS each year. See <a href="/in-effect-2026">what took effect in 2026</a>.</p>
 
 <h2>How it is enforced</h2>
 <p>CMS-0057-F does not create a new enforcement program. CMS uses the mechanisms that already exist for each kind of payer:</p>
@@ -174,17 +187,18 @@
 </ul>
 <p>For Medicare Advantage plans the same decision-time data also reaches program audits and, through the 2028 ratings, the Star Ratings appeals measures. See <a href="/guides/medicare-advantage-prior-auth-star-ratings">MA prior auth timeliness, appeals and Star Ratings</a>.</p>
 
-<h2>If you will not make the date</h2>
+<h2>If your APIs are not ready</h2>
 <ul>
-  <li><strong>State Medicaid and CHIP FFS programs</strong> may request an extension or an exemption, and must show specific barriers to timely compliance.</li>
-  <li><strong>QHP issuers on the FFEs</strong> may request an exception, conditioned on CMS approving a narrative justification each year.</li>
+  <li><strong>State Medicaid and CHIP FFS programs</strong> could apply for a one-time, one-year extension of the Provider Access, Payer-to-Payer and Prior Authorization API requirements, or for an exemption if at least 90 percent of beneficiaries are in managed care. The rule requires an extension to be approved, and an exemption to be requested, <em>before</em> the compliance date (<a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-431/subpart-B/section-431.80">42 CFR 431.80(c)</a> and the matching provisions for the other APIs and for CHIP). There is no extension for the Patient Access API.</li>
+  <li><strong>QHP issuers on the FFEs</strong> ask for an exception through a narrative justification in the QHP application, so the request is made during certification for a plan year. It must be approved, and it is not permanent.</li>
   <li><strong>Medicare Advantage organizations</strong> have no extension, exemption or exception pathway under CMS-0057-F.</li>
+  <li><strong>Medicaid and CHIP managed care plans</strong> have no federal extension process of their own. A plan that is past its date should raise it with the State, which enforces the requirement through its contract.</li>
 </ul>
 <div class="info-box">
   <strong>Check your own contract.</strong> For Medicaid managed care, your State contract sets how and when the State expects to see evidence. This page describes the federal rule, not your contract.
 </div>
 
-<h2>A checklist for testing what you stood up</h2>
+<h2>A checklist for testing your APIs</h2>
 <p>This list is practice, not rule text. It is what an auditor, a provider's EHR vendor or a member's app will run into first.</p>
 <ul>
   <li><strong>The capability statement is published and accurate.</strong> It names the FHIR, US Core and implementation guide versions you actually serve. The rule text still cites older versions at 45 CFR 170.215; if you serve later ones, say so.</li>
@@ -202,7 +216,7 @@
 
 <aside class="cho-cta" aria-label="Cloud Health Office">
     <p class="cho-cta-kicker">From the publisher of this guide</p>
-    <p class="cho-cta-title">Know where your APIs stand before CMS and your providers find out.</p>
+    <p class="cho-cta-title">Find out where your APIs stand.</p>
     <p>Cloud Health Office, from Aurelianware, runs the public test kits against a health plan's CMS-0057-F APIs and reports what passes, what fails and what is missing. It also serves the four APIs beside QNXT, Facets or HealthEdge for plans that need them. No plan runs it in production yet; its own test results are published nightly on synthetic data.</p>
     <div class="cho-cta-actions">
         <a class="cho-cta-primary" href="https://cloudhealthoffice.com/contact?interest=conformance-check&amp;utm_source=cms-0057-f.com&amp;utm_medium=referral&amp;utm_campaign=seo-cta&amp;utm_content=after-january-2027">Ask about a conformance check</a>
@@ -225,7 +239,7 @@
       <a href="https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability">Federal Register (CMS-0057-F)</a>
     </p>
     <p class="pub">Content is based on the publicly available final rule (RIN 0938-AU87). Implementation of APIs is a product concern — see <a href="https://cloudhealthoffice.com/cms-0057f-compliance">Cloud Health Office</a>.<br>
-    &copy; 2024–2026 Aurelianware, Inc. All rights reserved.</p>
+    &copy; 2024–2027 Aurelianware, Inc. All rights reserved.</p>
 </footer>
 
     <script src="/js/site.js" defer></script>

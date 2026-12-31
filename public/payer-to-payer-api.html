@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Payer-to-Payer API &amp; Data Exchange (CMS-0057-F): FHIR Requirements</title>
-    <meta name="description" content="How CMS-0057-F payer-to-payer data exchange works: patient opt-in, the five-year lookback, member matching, FHIR PDex and Bulk Data, concurrent payers, and the January 1, 2027 deadline.">
+    <meta name="description" content="How CMS-0057-F payer-to-payer data exchange works: patient opt-in, the five-year lookback, member matching, FHIR PDex and Bulk Data, concurrent payers, and who it applies to from January 1, 2027.">
     <meta name="keywords" content="Payer-to-Payer API, CMS-0057-F, payer data exchange, health plan data portability, patient data transfer, care continuity, concurrent payer exchange, five year data lookback, FHIR payer exchange, health plan interoperability">
     <link rel="canonical" href="https://cms-0057-f.com/payer-to-payer-api">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -35,7 +35,7 @@
         "description": "The CMS-0057-F Payer-to-Payer API: member consent, FHIR-based data retrieval, source vs new payer responsibilities, data persistence, reconciliation, provenance, identity matching, security, architecture, and build vs buy.",
         "url": "https://cms-0057-f.com/payer-to-payer-api",
         "datePublished": "2026-09-03",
-        "dateModified": "2026-11-22",
+        "dateModified": "2027-01-01",
         "author": { "@type": "Organization", "name": "Aurelianware, Inc." },
         "publisher": { "@type": "Organization", "name": "Aurelianware, Inc.", "url": "https://cloudhealthoffice.com" },
         "about": { "@type": "Thing", "name": "CMS Payer-to-Payer API" },
@@ -142,7 +142,7 @@
         <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
         <ul class="nav-links" id="nav-links">
             <li><a href="/">Overview</a></li>
-            <li><a href="/in-effect-2026">2026 status</a></li>
+            <li><a href="/in-effect-2026">In effect now</a></li>
             <li><a href="/patient-access-api">Patient Access API</a></li>
             <li><a href="/provider-access-api">Provider Access API</a></li>
             <li><a href="/payer-to-payer-api" class="active">Payer-to-Payer API</a></li>
@@ -153,7 +153,7 @@
             <li><a href="/faq">FAQ</a></li>
         </ul>
     </div>
-<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated November 2026</span></div>
+<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated January 2027</span></div>
 </nav>
 
 <div class="page-header">
@@ -171,7 +171,7 @@
         <li><strong>What it shares:</strong> up to five years of claims and encounter data (without remittance or cost-sharing details), USCDI clinical data, and prior authorization information other than for drugs.</li>
         <li><strong>Consent:</strong> opt-in. The new payer asks the member for permission and for their previous or concurrent coverage details.</li>
         <li><strong>Timing:</strong> the new payer requests data within one week of the start of coverage (or of the member's request), and the previous payer responds within one business day of receiving it. Concurrent payers exchange at least quarterly.</li>
-        <li><strong>Deadline:</strong> January 1, 2027 (for managed care plans and QHP issuers, the rating period or plan year beginning on or after that date).</li>
+        <li><strong>In effect:</strong> from January 1, 2027 (for managed care plans and QHP issuers, the rating period or plan year beginning on or after that date). <a href="/after-january-2027#find-your-date">Find your date</a>.</li>
     </ul>
 </div>
 
@@ -315,7 +315,7 @@
 
 <aside class="cho-cta" aria-label="Cloud Health Office">
     <p class="cho-cta-kicker">From the publisher of this guide</p>
-    <p class="cho-cta-title">Need payer-to-payer exchange live by January 1, 2027?</p>
+    <p class="cho-cta-title">Payer-to-payer exchange not live yet?</p>
     <p>Cloud Health Office, from Aurelianware, is a source-available, FHIR-native health plan administration platform. It serves the CMS-0057-F APIs beside QNXT, Facets or HealthEdge in a tenant your plan controls, then can take over one function at a time, on your schedule.</p>
     <div class="cho-cta-actions">
         <a class="cho-cta-primary" href="https://cloudhealthoffice.com/schedule-demo/?utm_source=cms-0057-f.com&amp;utm_medium=referral&amp;utm_campaign=seo-cta&amp;utm_content=payer-to-payer-api">Schedule a demo</a>
@@ -348,7 +348,7 @@
       <a href="https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability">Federal Register (CMS-0057-F)</a>
     </p>
     <p class="pub">Content is based on the publicly available final rule (RIN 0938-AU87). Implementation of APIs is a product concern — see <a href="https://cloudhealthoffice.com/cms-0057f-compliance">Cloud Health Office</a>.<br>
-    &copy; 2024–2026 Aurelianware, Inc. All rights reserved.</p>
+    &copy; 2024–2027 Aurelianware, Inc. All rights reserved.</p>
 </footer>
     <script src="/js/site.js" defer></script>
 </body>

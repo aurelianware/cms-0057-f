@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prior Authorization API (CMS-0057-F): Da Vinci CRD, DTR &amp; PAS Guide</title>
-    <meta name="description" content="The CMS-0057-F Prior Authorization API, due January 1, 2027: Da Vinci CRD, DTR and PAS, the 72-hour / 7-day decision rules in effect since 2026, and where X12 278 still fits.">
+    <meta name="description" content="The CMS-0057-F Prior Authorization API, in effect from January 1, 2027: Da Vinci CRD, DTR and PAS, the 72-hour / 7-day decision rules in effect since 2026, and where X12 278 still fits.">
     <meta name="keywords" content="Prior Authorization API, CMS-0057-F, PARDD API, Da Vinci CRD, Da Vinci DTR, Da Vinci PAS, prior authorization FHIR, electronic prior authorization, prior auth automation, prior authorization denial reasons, prior auth response times, healthcare prior authorization reform">
     <link rel="canonical" href="https://cms-0057-f.com/prior-authorization-api">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -17,11 +17,11 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://cms-0057-f.com/og.png">
     <meta property="og:title" content="Prior Authorization API (CMS-0057-F): Da Vinci CRD, DTR &amp; PAS Guide">
-    <meta property="og:description" content="What is already in force since January 1, 2026, what is due January 1, 2027, and how the Da Vinci CRD, DTR and PAS guides fit with X12 278.">
+    <meta property="og:description" content="What has been in force since January 1, 2026, what applies from January 1, 2027, and how the Da Vinci CRD, DTR and PAS guides fit with X12 278.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://cms-0057-f.com/prior-authorization-api">
     <meta name="twitter:title" content="Prior Authorization API (CMS-0057-F): Da Vinci CRD, DTR &amp; PAS Guide">
-    <meta name="twitter:description" content="What is already in force since January 1, 2026, what is due January 1, 2027, and how the Da Vinci CRD, DTR and PAS guides fit with X12 278.">
+    <meta name="twitter:description" content="What has been in force since January 1, 2026, what applies from January 1, 2027, and how the Da Vinci CRD, DTR and PAS guides fit with X12 278.">
     <link rel="stylesheet" href="/css/nav-extra.css">
     <link rel="stylesheet" href="/css/guides.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
         "description": "The CMS-0057-F Prior Authorization API in depth: the CRD/DTR/PAS Da Vinci workflow, X12 278, payer orchestration into utilization management and core administration systems, timeframes, and Da Vinci implementation guides.",
         "url": "https://cms-0057-f.com/prior-authorization-api",
         "datePublished": "2026-09-03",
-        "dateModified": "2026-11-22",
+        "dateModified": "2027-01-01",
         "author": { "@type": "Organization", "name": "Aurelianware, Inc." },
         "publisher": { "@type": "Organization", "name": "Aurelianware, Inc.", "url": "https://cloudhealthoffice.com" },
         "about": { "@type": "Thing", "name": "CMS Prior Authorization API" },
@@ -100,7 +100,7 @@
         <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
         <ul class="nav-links" id="nav-links">
             <li><a href="/">Overview</a></li>
-            <li><a href="/in-effect-2026">2026 status</a></li>
+            <li><a href="/in-effect-2026">In effect now</a></li>
             <li><a href="/patient-access-api">Patient Access API</a></li>
             <li><a href="/provider-access-api">Provider Access API</a></li>
             <li><a href="/payer-to-payer-api">Payer-to-Payer API</a></li>
@@ -111,7 +111,7 @@
             <li><a href="/faq">FAQ</a></li>
         </ul>
     </div>
-<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated November 2026</span></div>
+<div class="publisher-bar">Published by <a href="https://cloudhealthoffice.com">Aurelianware / Cloud Health Office</a> · Not CMS or HHS <span class="updated-chip">Updated January 2027</span></div>
 </nav>
 
 <div class="page-header">
@@ -135,7 +135,7 @@
 </div>
 
 <h2>Prior Authorization Process Requirements</h2>
-<p>Separate from the API itself, CMS finalized process improvements that apply <strong>regardless of how</strong> a payer receives a PA request — whether through the API, fax, phone, or portal. These requirements took effect in 2026, one year before the API mandate. The decision timeframes are <strong>72 hours for expedited requests</strong>, unless a shorter minimum timeframe is established under applicable state law, and <strong>7 calendar days for standard requests</strong>, with the possibility of an extension of up to 14 days in certain circumstances. They cover items and services only, not drugs (<a href="https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability">89 FR 8758</a>; <a href="https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f">CMS fact sheet</a>):</p>
+<p>Separate from the API itself, CMS finalized process improvements that apply <strong>regardless of how</strong> a payer receives a PA request — whether through the API, fax, phone, or portal. These requirements took effect in 2026, one year before the API requirements. The decision timeframes are <strong>72 hours for expedited requests</strong>, unless a shorter minimum timeframe is established under applicable state law, and <strong>7 calendar days for standard requests</strong>, with the possibility of an extension of up to 14 days in certain circumstances. They cover items and services only, not drugs (<a href="https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability">89 FR 8758</a>; <a href="https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f">CMS fact sheet</a>):</p>
 
 <div class="stat-row">
     <div class="stat-card">
@@ -156,7 +156,7 @@
 <p>When denying a prior authorization request, impacted payers must provide a <strong>specific reason</strong> for the denial in the notice sent to providers. Generic denials are no longer acceptable under the rule. This requirement addresses one of the most persistent pain points cited by providers in the rulemaking comment process.</p>
 
 <h3>Public Metrics Reporting</h3>
-<p>All impacted payers must publicly report prior authorization metrics, creating unprecedented transparency. These metrics will include approval and denial rates, average response times, and other measures that allow stakeholders to compare payer performance. This reporting requirement takes effect in 2026.</p>
+<p>All impacted payers must publicly report prior authorization metrics, creating unprecedented transparency. These metrics include approval and denial rates, average response times, and other measures that allow stakeholders to compare payer performance. This reporting requirement took effect in 2026.</p>
 
 <h3>Medicaid Notice &amp; Fair Hearings</h3>
 <p>CMS finalized clarifications to existing Medicaid beneficiary notice and fair hearing regulations as they apply to prior authorization decisions. These are characterized as clarifications to existing requirements and took effect on the rule's effective date.</p>
@@ -240,7 +240,7 @@
 
 <aside class="cho-cta" aria-label="Cloud Health Office">
     <p class="cho-cta-kicker">From the publisher of this guide</p>
-    <p class="cho-cta-title">Building CRD, DTR and PAS for January 1, 2027?</p>
+    <p class="cho-cta-title">Still building CRD, DTR and PAS?</p>
     <p>Cloud Health Office, from Aurelianware, is a source-available, FHIR-native health plan administration platform. It serves the CMS-0057-F APIs beside QNXT, Facets or HealthEdge in a tenant your plan controls, then can take over one function at a time, on your schedule.</p>
     <div class="cho-cta-actions">
         <a class="cho-cta-primary" href="https://cloudhealthoffice.com/schedule-demo/?utm_source=cms-0057-f.com&amp;utm_medium=referral&amp;utm_campaign=seo-cta&amp;utm_content=prior-authorization-api">Schedule a demo</a>
@@ -275,7 +275,7 @@
       <a href="https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability">Federal Register (CMS-0057-F)</a>
     </p>
     <p class="pub">Content is based on the publicly available final rule (RIN 0938-AU87). Implementation of APIs is a product concern — see <a href="https://cloudhealthoffice.com/cms-0057f-compliance">Cloud Health Office</a>.<br>
-    &copy; 2024–2026 Aurelianware, Inc. All rights reserved.</p>
+    &copy; 2024–2027 Aurelianware, Inc. All rights reserved.</p>
 </footer>
     <script src="/js/site.js" defer></script>
 </body>
